@@ -12,12 +12,14 @@ sistema, no su historial.
 
 ---
 
-## Autores del proyecto
+## Autoría y colaboración
 
-| Encargado | Área | Cargo |
+| Persona | Rol | Área |
 |---|---|---|
-| **Dereck Quiñonez** | Desarrollo web, técnico e informático | CTO — Chief Technology Officer |
-| **Felipe Torres** | Branding, comunicación y relaciones institucionales | CMO — Chief Marketing Officer |
+| **Dereck Quiñonez** | Autor del software | Desarrollo web, técnico e informático |
+| **Felipe Torres** | Colaborador comercial (no autor) | Branding, comunicación y relaciones institucionales |
+
+La autoría del código y de la obra corresponde a Dereck Quiñonez. Felipe Torres colaboró en el área comercial y de contactos, sin participar en la creación del software.
 
 ---
 
